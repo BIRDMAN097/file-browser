@@ -71,6 +71,7 @@ while True:
       elif b == "cd":
            try:
                 c = input("ENTER A DIRECTORY  : ").strip()
+                os.chdir(c)
            except FileNotFoundError:
                     print("NO SUCH DIRECTORY\n")
            except NotADirectoryError:
